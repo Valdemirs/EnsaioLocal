@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensaio Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+    <header>
+        <h1>ENSAIO LOCAL</h1>
+        <p>CCB Jardim Santo Antônio - Osasco SP</p>
+    </header>
+
+    <section>
+        <label for="data">Data do ensaio</label>
+        <input id="data" type="date">
+
+        <label for="atendeu">Encarregado que atendeu</label>
+        <input id="atendeu" placeholder="Nome do encarregado">
+
+        <label for="hinos">Hinos tocados</label>
+        <textarea id="hinos" placeholder="Ex.: 12, 45, 108"></textarea>
+    </section>
+
+    <section>
+        <div class="hero">
+            TOTAL DE MÚSICOS
+            <strong id="musicos">0</strong>
+        </div>
+
+        <div class="tabs" id="tabs"></div>
+        <div id="instrumentos"></div>
+    </section>
+
+    <section>
+        <h2>Presença no ensaio</h2>
+
+        <div id="presenca"></div>
+
+        <label for="vis">Visitas</label>
+        <textarea id="vis" placeholder="Nomes ou congregações"></textarea>
+
+        <label for="enc">Encarregados visitantes</label>
+        <textarea id="enc" placeholder="Nomes e congregações"></textarea>
+    </section>
+
+    <section class="summary">
+        <h2>Resumo do ensaio</h2>
+
+        <div id="resumo" style="display:block"></div>
+
+        <div class="hero" style="display:block">
+            TOTAL GERAL DE PRESENTES
+            <strong id="total">0</strong>
+        </div>
+
+        <p class="hint">
+            Inclua visitantes e encarregados na categoria
+            correspondente, sem duplicar pessoas.
+        </p>
+    </section>
+
+    <section class="actions">
+        <button class="pdf" id="pdf">
+            Gerar PDF • 4 por folha A4
+        </button>
+
+        <button class="png" id="png">
+            Gerar imagem PNG • individual
+        </button>
+
+        <button id="copiar">
+            Copiar relatório
+        </button>
+
+        <button class="reset" id="zerar">
+            Zerar ensaio
+        </button>
+
+        <span id="status" role="status"></span>
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
